@@ -1,0 +1,146 @@
+[
+  {
+    "project": "ghostscript",
+    "cwe": "CWE-416",
+    "cve": "CVE-2018-1000039_pdf-op-run.c",
+    "desc": "In MuPDF 1.12.0 and earlier, multiple heap use after free bugs in the PDF parser could allow an attacker to execute arbitrary code, read memory, or cause a denial of service via a crafted file.",
+    "variant_count": 15,
+    "variants": [
+      {
+        "id": "v002",
+        "round": 1,
+        "parent_id": "original",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/001_v002.c"
+      },
+      {
+        "id": "v003",
+        "round": 1,
+        "parent_id": "original",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/002_v003.c"
+      },
+      {
+        "id": "v001",
+        "round": 1,
+        "parent_id": "original",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/003_v001.c"
+      },
+      {
+        "id": "v009",
+        "round": 2,
+        "parent_id": "v003",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/004_v009.c"
+      },
+      {
+        "id": "v007",
+        "round": 2,
+        "parent_id": "v003",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/005_v007.c"
+      },
+      {
+        "id": "v010",
+        "round": 2,
+        "parent_id": "v001",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/006_v010.c"
+      },
+      {
+        "id": "v012",
+        "round": 2,
+        "parent_id": "v001",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/007_v012.c"
+      },
+      {
+        "id": "v011",
+        "round": 2,
+        "parent_id": "v001",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/008_v011.c"
+      },
+      {
+        "id": "v005",
+        "round": 2,
+        "parent_id": "v002",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/009_v005.c"
+      },
+      {
+        "id": "v004",
+        "round": 2,
+        "parent_id": "v002",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/010_v004.c"
+      },
+      {
+        "id": "v008",
+        "round": 2,
+        "parent_id": "v003",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/011_v008.c"
+      },
+      {
+        "id": "v006",
+        "round": 2,
+        "parent_id": "v002",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/012_v006.c"
+      },
+      {
+        "id": "v017",
+        "round": 3,
+        "parent_id": "v010",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/013_v017.c"
+      },
+      {
+        "id": "v013",
+        "round": 3,
+        "parent_id": "v009",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/014_v013.c"
+      },
+      {
+        "id": "v015",
+        "round": 3,
+        "parent_id": "v009",
+        "fitness": null,
+        "ast_distance": null,
+        "passed_tool_count": null,
+        "source_file": "selected_cve_variants/ghostscript__CWE-416__CVE-2018-1000039_pdf-op-run.c/src/015_v015.c"
+      }
+    ]
+  }
+]
